@@ -1,0 +1,353 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Rakibul Hassan Shiam - Technology Enthusiast | Robotics & AI Developer Portfolio">
+    <title>Rakibul Hassan Shiam | Robotics & AI Developer</title>
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Custom Cursor -->
+    <div class="cursor"></div>
+    <div class="cursor-follower"></div>
+
+    <!-- Preloader -->
+    <div class="preloader">
+        <div class="preloader-content">
+            <div class="loader-ring"></div>
+            <div class="loader-text">
+                <span class="loading-letter">L</span>
+                <span class="loading-letter">O</span>
+                <span class="loading-letter">A</span>
+                <span class="loading-letter">D</span>
+                <span class="loading-letter">I</span>
+                <span class="loading-letter">N</span>
+                <span class="loading-letter">G</span>
+            </div>
+        </div>
+    </div>
+
+    <!-- Animated Background -->
+    <div class="animated-bg">
+        <canvas id="particleCanvas"></canvas>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="#home" class="logo">
+                <span class="logo-text">RHS</span>
+                <span class="logo-dot"></span>
+            </a>
+            <ul class="nav-menu">
+                <li><a href="#home" class="nav-link active">Home</a></li>
+                <li><a href="#about" class="nav-link">About</a></li>
+                <li><a href="#skills" class="nav-link">Skills</a></li>
+                <li><a href="#projects" class="nav-link">Projects</a></li>
+                <li><a href="#tools" class="nav-link">Tools</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <div class="hero-text">
+                <p class="hero-greeting">Hello, I'm</p>
+                <h1 class="hero-name">
+                    <span class="name-part">Rakibul</span>
+                    <span class="name-part">Hassan</span>
+                    <span class="name-part glow-text">Shiam</span>
+                </h1>
+                <p class="hero-tagline">
+                    <span class="typewriter"></span>
+                    <span class="cursor-blink">|</span>
+                </p>
+                <div class="hero-buttons">
+                    <a href="#projects" class="btn btn-primary magnetic-btn">
+                        <span>View Projects</span>
+                        <div class="btn-glow"></div>
+                    </a>
+                    <a href="#contact" class="btn btn-secondary magnetic-btn">
+                        <span>Get In Touch</span>
+                        <div class="btn-glow"></div>
+                    </a>
+                </div>
+            </div>
+            <div class="hero-visual">
+                <div class="floating-card card-1"></div>
+                <div class="floating-card card-2"></div>
+                <div class="floating-card card-3"></div>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <div class="mouse">
+                <div class="wheel"></div>
+            </div>
+            <p>Scroll Down</p>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about section-padding">
+        <div class="container">
+            <h2 class="section-title reveal-text">
+                <span class="title-number">01.</span>
+                About Me
+            </h2>
+            <div class="about-content">
+                <div class="about-text reveal-left">
+                    <p class="about-intro">
+                        I'm a passionate <span class="highlight">Technology Enthusiast</span> specializing in 
+                        <span class="highlight">Robotics</span> and <span class="highlight">Artificial Intelligence</span>.
+                    </p>
+                    <p>
+                        My journey in technology is driven by an insatiable curiosity to push the boundaries 
+                        of what's possible. From developing intelligent systems to creating immersive gaming 
+                        experiences, I thrive on transforming innovative ideas into reality.
+                    </p>
+                    <p>
+                        With expertise spanning robotics, embedded systems, computer vision, and deep learning, 
+                        I bring a multidisciplinary approach to every project. My work combines cutting-edge 
+                        technology with practical solutions that make a real-world impact.
+                    </p>
+                </div>
+                <div class="about-cards reveal-right">
+                    <div class="info-card glass-card">
+                        <div class="card-icon">🎯</div>
+                        <h3>Mission</h3>
+                        <p>Creating intelligent systems that bridge the gap between humans and machines</p>
+                    </div>
+                    <div class="info-card glass-card">
+                        <div class="card-icon">⚡</div>
+                        <h3>Passion</h3>
+                        <p>Exploring the frontiers of AI, robotics, and interactive technology</p>
+                    </div>
+                    <div class="info-card glass-card">
+                        <div class="card-icon">🚀</div>
+                        <h3>Vision</h3>
+                        <p>Building tomorrow's technology with today's innovation</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="skills section-padding">
+        <div class="container">
+            <h2 class="section-title reveal-text">
+                <span class="title-number">02.</span>
+                Skills & Expertise
+            </h2>
+            <div class="skills-grid">
+                <div class="skill-card glass-card reveal-scale" data-skill="game">
+                    <div class="skill-icon">🎮</div>
+                    <h3>Game Development</h3>
+                    <p>Creating immersive gaming experiences with advanced mechanics and stunning visuals</p>
+                    <div class="skill-bar">
+                        <div class="skill-progress" data-progress="90"></div>
+                    </div>
+                </div>
+                <div class="skill-card glass-card reveal-scale" data-skill="robotics">
+                    <div class="skill-icon">🤖</div>
+                    <h3>Robotics & Embedded Systems</h3>
+                    <p>Designing and programming intelligent robotic systems with precision control</p>
+                    <div class="skill-bar">
+                        <div class="skill-progress" data-progress="95"></div>
+                    </div>
+                </div>
+                <div class="skill-card glass-card reveal-scale" data-skill="programming">
+                    <div class="skill-icon">💻</div>
+                    <h3>Programming</h3>
+                    <p>Expert in multiple languages and frameworks for diverse application development</p>
+                    <div class="skill-bar">
+                        <div class="skill-progress" data-progress="92"></div>
+                    </div>
+                </div>
+                <div class="skill-card glass-card reveal-scale" data-skill="ai">
+                    <div class="skill-icon">🧠</div>
+                    <h3>Computer Vision & Deep Learning</h3>
+                    <p>Implementing cutting-edge AI models for visual recognition and intelligent systems</p>
+                    <div class="skill-bar">
+                        <div class="skill-progress" data-progress="88"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="projects section-padding">
+        <div class="container">
+            <h2 class="section-title reveal-text">
+                <span class="title-number">03.</span>
+                Featured Projects
+            </h2>
+            <div class="projects-grid">
+                <div class="project-card glass-card reveal-scale">
+                    <div class="project-image">
+                        <div class="project-overlay">
+                            <button class="view-project-btn magnetic-btn">View Details</button>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <h3>AI-Powered Robotics System</h3>
+                        <p>Autonomous robot with computer vision and deep learning capabilities for object detection and navigation</p>
+                        <div class="project-tags">
+                            <span class="tag">Python</span>
+                            <span class="tag">YOLO v8</span>
+                            <span class="tag">Robotics</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="project-card glass-card reveal-scale">
+                    <div class="project-image">
+                        <div class="project-overlay">
+                            <button class="view-project-btn magnetic-btn">View Details</button>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <h3>Immersive 3D Game Experience</h3>
+                        <p>Unity-based game featuring advanced physics, AI opponents, and stunning visual effects</p>
+                        <div class="project-tags">
+                            <span class="tag">Unity</span>
+                            <span class="tag">C#</span>
+                            <span class="tag">3D Modeling</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="project-card glass-card reveal-scale">
+                    <div class="project-image">
+                        <div class="project-overlay">
+                            <button class="view-project-btn magnetic-btn">View Details</button>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <h3>Smart Vision System</h3>
+                        <p>Real-time object detection and tracking system using advanced computer vision algorithms</p>
+                        <div class="project-tags">
+                            <span class="tag">OpenCV</span>
+                            <span class="tag">Deep Learning</span>
+                            <span class="tag">AI</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Tools Section -->
+    <section id="tools" class="tools section-padding">
+        <div class="container">
+            <h2 class="section-title reveal-text">
+                <span class="title-number">04.</span>
+                Tools & Software
+            </h2>
+            <div class="tools-grid">
+                <div class="tool-card glass-card reveal-scale">
+                    <div class="tool-icon">🔧</div>
+                    <h3>Fusion 360</h3>
+                    <p>3D CAD/CAM software for mechanical design and engineering</p>
+                    <div class="tool-glow"></div>
+                </div>
+                <div class="tool-card glass-card reveal-scale">
+                    <div class="tool-icon">🎯</div>
+                    <h3>Unity Game Engine</h3>
+                    <p>Professional game development platform for 2D and 3D experiences</p>
+                    <div class="tool-glow"></div>
+                </div>
+                <div class="tool-card glass-card reveal-scale">
+                    <div class="tool-icon">👁️</div>
+                    <h3>YOLO v8</h3>
+                    <p>State-of-the-art object detection and computer vision framework</p>
+                    <div class="tool-glow"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact section-padding">
+        <div class="container">
+            <h2 class="section-title reveal-text">
+                <span class="title-number">05.</span>
+                Get In Touch
+            </h2>
+            <div class="contact-content">
+                <div class="contact-info reveal-left">
+                    <h3>Let's Create Something Amazing</h3>
+                    <p>I'm always open to discussing new projects, creative ideas, or opportunities to be part of your vision.</p>
+                    <div class="contact-details">
+                        <div class="contact-item glass-card">
+                            <div class="contact-icon">📧</div>
+                            <div>
+                                <h4>Email</h4>
+                                <a href="mailto:rakibulhassan2226@gmail.com">rakibulhassan2226@gmail.com</a>
+                            </div>
+                        </div>
+                        <div class="contact-item glass-card">
+                            <div class="contact-icon">📱</div>
+                            <div>
+                                <h4>Phone</h4>
+                                <a href="tel:+8801771934195">+880 1771 934195</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="contact-form-wrapper reveal-right">
+                    <form class="contact-form glass-card">
+                        <div class="form-group">
+                            <input type="text" id="name" required>
+                            <label for="name">Your Name</label>
+                            <div class="input-border"></div>
+                        </div>
+                        <div class="form-group">
+                            <input type="email" id="email" required>
+                            <label for="email">Your Email</label>
+                            <div class="input-border"></div>
+                        </div>
+                        <div class="form-group">
+                            <textarea id="message" rows="5" required></textarea>
+                            <label for="message">Your Message</label>
+                            <div class="input-border"></div>
+                        </div>
+                        <button type="submit" class="btn btn-primary magnetic-btn">
+                            <span>Send Message</span>
+                            <div class="btn-glow"></div>
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <p class="footer-text">Designed & Built by <span class="highlight">Rakibul Hassan Shiam</span></p>
+                <p class="footer-copyright">© 2026 All Rights Reserved</p>
+            </div>
+            <div class="footer-decoration">
+                <div class="decoration-line"></div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
